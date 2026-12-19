@@ -1,4 +1,4 @@
-# Kawin Games — hub รวมเกม
+# KG Play Center — hub รวมเกม
 
 หน้าเว็บรวมเกม (static ล้วน ไม่มี build) → https://kawinp-droid.github.io/games/
 
