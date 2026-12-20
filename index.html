@@ -8,13 +8,26 @@
       name="description"
       content="รวมเกมเล็ก ๆ ของ Kawin เล่นฟรีบนเบราว์เซอร์ ไม่ต้องโหลด ไม่ต้องสมัคร: Restuarush, อสูรข้ามยุค, Bolt Sort"
     />
-    <meta property="og:title" content="KG Play Center — รวมเกมเล่นฟรี" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="KG Play Center" />
+    <meta property="og:url" content="https://kawinp-droid.github.io/games/" />
+    <meta property="og:title" content="KG Play Center — รวมเกมเล่นฟรีบนเบราว์เซอร์" />
     <meta
       property="og:description"
+      content="รวมเกมเล็ก ๆ ที่เล่นได้ทันทีบนเบราว์เซอร์ — ไม่ต้องโหลด ไม่ต้องสมัคร เล่นได้ทั้งมือถือและคอม"
+    />
+    <meta property="og:image" content="https://kawinp-droid.github.io/games/assets/og-cover.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="KG Play Center — รวมเกมเล่นฟรีบนเบราว์เซอร์" />
+    <meta
+      name="twitter:description"
       content="รวมเกมเล็ก ๆ ที่เล่นได้ทันทีบนเบราว์เซอร์ — ไม่ต้องโหลด ไม่ต้องสมัคร"
     />
-    <meta property="og:type" content="website" />
+    <meta name="twitter:image" content="https://kawinp-droid.github.io/games/assets/og-cover.jpg" />
     <meta name="theme-color" content="#0b0f17" />
+    <link rel="preload" as="image" href="assets/kg-logo.webp" type="image/webp" />
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32" />
     <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" sizes="180x180" />
@@ -28,15 +41,22 @@
   <body>
     <main>
       <header class="hero">
-        <span class="kicker">PLAY IN BROWSER · ฟรี</span>
-        <h1>KG <span>Play Center</span></h1>
+        <img
+          class="logo"
+          src="assets/kg-logo.webp"
+          alt="โลโก้ KG"
+          width="720"
+          height="485"
+          fetchpriority="high"
+        />
+        <h1>KG PLAY <span>CENTER</span></h1>
         <p>
-          รวมเกมเล็ก ๆ ที่เล่นได้ทันทีบนเบราว์เซอร์ — ไม่ต้องโหลด ไม่ต้องสมัคร
-          เล่นได้ทั้งมือถือและคอม
+          รวมเกมเล็กๆ ที่เล่นได้ทันทีบนเบราว์เซอร์<br />
+          ไม่ต้องโหลด ไม่ต้องสมัคร เล่นได้ทั้งมือถือและคอม
         </p>
       </header>
 
-      <section class="grid" aria-label="รายการเกม">
+      <section class="games" aria-label="รายการเกม">
         <a
           class="card restuarush"
           href="https://kawinp-droid.github.io/restuarush/"
@@ -46,10 +66,10 @@
           <div class="thumb">
             <img
               src="assets/restuarush.jpg"
-              alt="ภาพหน้าแรกเกม Restuarush"
-              width="430"
-              height="932"
-              loading="lazy"
+              alt="ภาพปกเกม Restuarush — พ่อครัวผัดกระทะไฟในครัว"
+              width="1280"
+              height="720"
+              fetchpriority="high"
             />
           </div>
           <div class="body">
@@ -63,7 +83,7 @@
               เกมทำครัวแข่งกับเวลา หยิบ ปรุง เสิร์ฟให้ทันใจ เป็น PWA
               ติดตั้งบนหน้าจอ iPhone แล้วเล่นเต็มจอออฟไลน์ได้
             </p>
-            <span class="play">เล่นเลย <span aria-hidden="true">→</span></span>
+            <span class="play">เล่นเลย <span class="arrow" aria-hidden="true">→</span></span>
           </div>
         </a>
 
@@ -76,9 +96,9 @@
           <div class="thumb">
             <img
               src="assets/myth-rpg-idle-play.jpg"
-              alt="ภาพหน้าแรกเกม อสูรข้ามยุค"
-              width="430"
-              height="932"
+              alt="ภาพปกเกม อสูรข้ามยุค — นักรบถือดาบไฟเผชิญมังกรยักษ์"
+              width="1280"
+              height="720"
               loading="lazy"
             />
           </div>
@@ -90,10 +110,10 @@
             </div>
             <h2>อสูรข้ามยุค</h2>
             <p>
-              เกม Idle RPG แนวสะสมของหายาก — เปิดหีบ อัปเลเวลให้ของดีออกบ่อยขึ้น
+              เกม Idle RPG แนวสะสมของหายาก – เปิดหีบ อัปเลเวลให้ของดีออกบ่อยขึ้น
               ปลดล็อกอาชีพ แล้วปล่อยให้เล่นอัตโนมัติ
             </p>
-            <span class="play">เล่นเลย <span aria-hidden="true">→</span></span>
+            <span class="play">เล่นเลย <span class="arrow" aria-hidden="true">→</span></span>
           </div>
         </a>
 
@@ -106,9 +126,9 @@
           <div class="thumb">
             <img
               src="assets/bolt-sort.jpg"
-              alt="ภาพหน้าแรกเกม Bolt Sort"
-              width="430"
-              height="932"
+              alt="ภาพปกเกม Bolt Sort — น็อตสีสันบนแผ่นเหล็ก"
+              width="1280"
+              height="720"
               loading="lazy"
             />
           </div>
@@ -120,10 +140,10 @@
             </div>
             <h2>Bolt Sort</h2>
             <p>
-              ปริศนาไขน็อตเรียงสี ไขน็อตให้ตรงสี ถอดแผ่นเหล็กให้หมด
-              40 ด่านที่ผ่านการตรวจว่าแก้ได้ทุกด่าน
+              ปริศนาไขน็อตเรียงสีให้ครบ 5 ถึงล้างช่อง ถอดแผ่นเหล็กให้หมด
+              40 ด่านที่ผ่านการตรวจว่ามีทางแก้ทุกด่าน
             </p>
-            <span class="play">เล่นเลย <span aria-hidden="true">→</span></span>
+            <span class="play">เล่นเลย <span class="arrow" aria-hidden="true">→</span></span>
           </div>
         </a>
       </section>
@@ -132,9 +152,7 @@
     <footer>
       <p>
         สร้างโดย Kawin · เกมทั้งหมดเล่นฟรี ·
-        <a href="https://github.com/kawinp-droid" target="_blank" rel="noopener"
-          >GitHub</a
-        >
+        <a href="https://github.com/kawinp-droid" target="_blank" rel="noopener">GitHub</a>
       </p>
     </footer>
     <script>

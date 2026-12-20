@@ -1,5 +1,5 @@
 // KG Play Center service worker — network-first, cache fallback (offline)
-const CACHE = 'kg-play-center-v1';
+const CACHE = 'kg-play-center-v2';
 const PRECACHE = [
   './',
   'index.html',
@@ -11,6 +11,8 @@ const PRECACHE = [
   'assets/icon-192.png',
   'assets/icon-512.png',
   'assets/icon-maskable-512.png',
+  'assets/kg-logo.webp',
+  'assets/og-cover.jpg',
   'assets/restuarush.jpg',
   'assets/myth-rpg-idle-play.jpg',
   'assets/bolt-sort.jpg',
