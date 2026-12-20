@@ -1,5 +1,5 @@
 // KG Play Center service worker — network-first, cache fallback (offline)
-const CACHE = 'kg-play-center-v2';
+const CACHE = 'kg-play-center-v3';
 const PRECACHE = [
   './',
   'index.html',
