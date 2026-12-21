@@ -8,6 +8,7 @@
 | Restuarush | https://kawinp-droid.github.io/restuarush/ | `kawinp-droid/restuarush` |
 | อสูรข้ามยุค | https://kawinp-droid.github.io/myth-rpg-idle-play/ | `kawinp-droid/myth-rpg-idle-play` |
 | Bolt Sort | https://kawinp-droid.github.io/bolt-sort/ | `kawinp-droid/bolt-sort` |
+| Stardew Companion (แอปช่วยเล่น ไม่ใช่เกม) | https://kawinp-droid.github.io/stardew-companion/ | `kawinp-droid/stardew-companion` |
 
 ทุกเกมยังอยู่ใน repo ของตัวเองและ deploy แยกกัน — hub แค่ลิงก์ไปหา
 
@@ -29,6 +30,7 @@ games/
 │  ├─ restuarush.jpg           ภาพปกการ์ด 1280×427 (3:1) — แคปจากเกมจริง (รอบเปิดร้าน)
 │  ├─ myth-rpg-idle-play.jpg   ภาพปกการ์ด 1280×427 — แคปจากเกมจริง (ต่อสู้ผีดิบ ยุคโบราณ)
 │  ├─ bolt-sort.jpg            ภาพปกการ์ด 1280×427 — ครอปจากภาพพื้นหลังเมนูจริงของเกม (src/assets/art/menu.jpg)
+│  ├─ stardew-companion.jpg    ภาพปกการ์ด 1280×427 — ครอปจากฉากฤดูใบไม้ผลิของแอป (assets/bg/spring.jpg)
 │  ├─ og-cover.jpg             รูปแชร์ลิงก์ og:image / twitter:image 1200×630
 │  ├─ favicon.svg              ไอคอนแท็บเบราว์เซอร์ (น็อตสีทองบนพื้นเข้ม มุมโค้ง)
 │  ├─ favicon-32.png
@@ -44,7 +46,7 @@ games/
 - **Android (Chrome):** เมนู ⋮ → "เพิ่มลงในหน้าจอหลัก" / "ติดตั้งแอป" → ได้ไอคอน KG Play Center เปิดแบบ standalone
 - **iPhone/iPad (Safari):** แชร์ → "เพิ่มไปยังหน้าจอโฮม" → ใช้ `apple-touch-icon.png` (180×180) เปิดแบบเต็มจอ
 - **เดสก์ท็อป (Chrome/Edge):** ไอคอนติดตั้งใน address bar → เปิดเป็นหน้าต่างแอปแยก
-- Service worker (`sw.js`) แคชหน้า hub + โลโก้ + ปกเกมไว้ เปิดซ้ำตอนออฟไลน์ได้ (network-first: ออนไลน์เมื่อไหร่ได้ไฟล์ใหม่อยู่เสมอ) — ถ้าเพิ่มไฟล์ถาวรใหม่แล้วอยากให้มีตอนออฟไลน์ ให้เพิ่มใน `PRECACHE` และ bump `CACHE` ใน `sw.js` (ล่าสุด `kg-play-center-v3`)
+- Service worker (`sw.js`) แคชหน้า hub + โลโก้ + ปกเกมไว้ เปิดซ้ำตอนออฟไลน์ได้ (network-first: ออนไลน์เมื่อไหร่ได้ไฟล์ใหม่อยู่เสมอ) — ถ้าเพิ่มไฟล์ถาวรใหม่แล้วอยากให้มีตอนออฟไลน์ ให้เพิ่มใน `PRECACHE` และ bump `CACHE` ใน `sw.js` (ล่าสุด `kg-play-center-v4`)
 - ไอคอน PNG (192/512/maskable/apple/favicon) สร้างจากโลโก้ KG + พื้นกรมท่าด้วย sharp (ภาพต้นฉบับเป็น JPEG พื้นดำ ตัดพื้นเป็นโปร่งใสด้วยสูตร alpha ตามความสว่าง) — ไฟล์ SVG `icon.svg` / `icon-maskable.svg` ยังเป็นไอคอนน็อตเวอร์ชันเดิม ไว้เป็นต้นฉบับสำรอง
 - เปลี่ยนธีมสีแถบสถานะ: `theme_color` / `background_color` ใน `manifest.webmanifest` + `<meta name="theme-color">` = `#0b0f17`
 - `og:image` / `twitter:image` ชี้ไป `https://kawinp-droid.github.io/games/assets/og-cover.jpg` (absolute URL เพราะ scraper ต้องดึงจากภายนอกได้)
@@ -52,7 +54,7 @@ games/
 ## วิธีเพิ่มเกมใหม่
 1. เตรียมภาพปกแนวนอนกว้าง 1280×427 (3:1) จากภาพในเกมจริง — แคปเกมด้วย Playwright แล้วครอป หรือใช้ BG/ภาพศิลป์ของเกม → บันทึกเป็น `assets/<slug>.jpg` (JPEG q82 ~30–100KB)
 2. ก๊อปบล็อก `<a class="card ...">` ใน `index.html` แล้วแก้ชื่อ/แท็ก/คำอธิบาย/ลิงก์/รูป/alt
-3. เพิ่มชื่อไฟล์รูปใน `PRECACHE` ของ `sw.js` และ bump เลข `CACHE` (v2 → v3)
+3. เพิ่มชื่อไฟล์รูปใน `PRECACHE` ของ `sw.js` และ bump เลข `CACHE` (v4 → v5)
 4. commit + push เข้า `main` → เว็บอัปเดตอัตโนมัติ (~1 นาที)
 
 ## หมายเหตุ

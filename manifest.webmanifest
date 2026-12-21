@@ -1,7 +1,7 @@
 {
   "name": "KG Play Center",
   "short_name": "KG Play",
-  "description": "ศูนย์รวมเกมของ Kawin — Restuarush, อสูรข้ามยุค, Bolt Sort เล่นในเบราว์เซอร์ได้เลย",
+  "description": "ศูนย์รวมเกมของ Kawin — Restuarush, อสูรข้ามยุค, Bolt Sort, Stardew Companion เล่นในเบราว์เซอร์ได้เลย",
   "lang": "th",
   "start_url": "./",
   "scope": "./",
