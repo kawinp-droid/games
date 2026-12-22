@@ -1,5 +1,5 @@
 // KG Play Center service worker — network-first, cache fallback (offline)
-const CACHE = 'kg-play-center-v4';
+const CACHE = 'kg-play-center-v5';
 const PRECACHE = [
   './',
   'index.html',
@@ -16,6 +16,7 @@ const PRECACHE = [
   'assets/restuarush.jpg',
   'assets/myth-rpg-idle-play.jpg',
   'assets/bolt-sort.jpg',
+  'assets/werewolf-game.jpg',
   'assets/stardew-companion.jpg',
 ];
 
